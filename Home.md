@@ -6,4 +6,11 @@ This wiki explains the machine learning framework to automatically predict trip 
 * Transit itinerary inference
 * Purpose (activity) detection
 
+The generated machine learning framework and its relation to Itinerum platform have been shown in following flowchart:
 
+<p align="center">
+<img src="https://github.com/Ali-TRIPLab/Itinerum-machine-learning-framework/blob/master/ML-framework.PNG?raw=true" width="400">
+</p>
+
+
+***
