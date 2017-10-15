@@ -20,7 +20,7 @@ The process for generating such attributes has been shown in the following flowc
     <th class="tg-9hbo">Definition</th>
   </tr>
   <tr>
-    <td class="tg-jogk" colspan="2"><i>GPS tracks characteristics</td>
+    <td class="tg-jogk" colspan="2"><i><b>GPS tracks characteristics</td>
   </tr>
   <tr>
     <td class="tg-yw4l">cumulative_distance</td>
@@ -55,7 +55,7 @@ The process for generating such attributes has been shown in the following flowc
     <td class="tg-yw4l">Difference between Min. and Max. Acceleration (km=h2) between O-D</td>
   </tr>
   <tr>
-    <td class="tg-jogk" colspan="2"><i>Time and Day characteristics</td>
+    <td class="tg-jogk" colspan="2"><i><b>Time and Day characteristics</td>
   </tr>
   <tr>
     <td class="tg-yw4l">hour_end</td>
@@ -66,7 +66,7 @@ The process for generating such attributes has been shown in the following flowc
     <td class="tg-yw4l">1: Monday, 2: Tuesday, 3:Wednesday. 4:Thursday, 5:Friday. 6:Saturday, 7:Sunday</td>
   </tr>
   <tr>
-    <td class="tg-yw4l" colspan="2"><i>Socio-demographics characteristics</td>
+    <td class="tg-yw4l" colspan="2"><i><b>Socio-demographics characteristics</td>
   </tr>
   <tr>
     <td class="tg-yw4l">age</td>
@@ -85,7 +85,7 @@ The process for generating such attributes has been shown in the following flowc
     <td class="tg-yw4l">The average value of residential buildings around each individual’s home</td>
   </tr>
   <tr>
-    <td class="tg-jogk" colspan="2"><i>Geographical and closeness characteristics</td>
+    <td class="tg-jogk" colspan="2"><i><b>Geographical and closeness characteristics</td>
   </tr>
   <tr>
     <td class="tg-yw4l">distance_stop_start</td>
