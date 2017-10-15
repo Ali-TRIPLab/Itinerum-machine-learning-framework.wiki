@@ -1,6 +1,19 @@
 In order to detect the mode of transport, a Random Forest (RF) model has been generated based on 10,518 validated trips
-from MTL Trajet Survey [1]. The attributes used in the RF model have been shown in the following table. 
+from MTL Trajet Survey [1]. The attributes used in the RF model have been shown in TABLE1 at the end of this page. 
 
+
+
+
+Such attributes can be gathered 
+The process for generating such attributes has been shown in the following flowchart:
+
+<p align="center">
+<img src = "https://github.com/Ali-TRIPLab/Itinerum-machine-learning-framework/blob/master/mode_detection_functions.png?raw=true" width = "500">
+</p>
+
+
+
+***
 <table class="tg">
   <tr>
     <th class="tg-9hbo">Attributes</th>
@@ -99,15 +112,7 @@ from MTL Trajet Survey [1]. The attributes used in the RF model have been shown 
     <td class="tg-yw4l">1: if the destination is located in Montreal Island, 0: otherwise</td>
   </tr>
 </table>
-
-
-Such attributes can be gathered 
-The process for generating such attributes has been shown in the following flowchart:
-
-<p align="center">
-<img src = "https://github.com/Ali-TRIPLab/Itinerum-machine-learning-framework/blob/master/mode_detection_functions.png?raw=true" width = "500">
-</p>
-
+***
 
 
 
